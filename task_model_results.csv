@@ -1,0 +1,4 @@
+Model,Accuracy,F1,AUC
+Baseline,0.542,0.0,0.5
+Naive Bayes,0.801,0.801,0.884
+Logistic regression,0.808,0.795,0.889
